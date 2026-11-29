@@ -153,7 +153,8 @@
     "v_141",
     "img_142",
     "v_142",
-    "img_143"
+    "img_143",
+    "v_143"
   ],
   "logs": [
     {
@@ -1675,6 +1676,16 @@
       "pinterest_url": "Live on Profile",
       "media": "pin_concrete-calculator.jpg",
       "timestamp": "2026-11-29T01:00:09.539886",
+      "status": "SUCCESS"
+    },
+    {
+      "id": "v_143",
+      "media_type": "video",
+      "title": "\ud83d\udee0\ufe0f STOP OVERPAYING FOR MATERIALS: Posts, Rails & Pickets Formula For A 100 ft Privacy Fence",
+      "link": "https://tool-1-pied.vercel.app/calculators/garden/fence-calculator",
+      "pinterest_url": "Live on Profile",
+      "media": "video_fence-calculator.mp4",
+      "timestamp": "2026-11-29T12:52:27.276508",
       "status": "SUCCESS"
     }
   ],
