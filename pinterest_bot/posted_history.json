@@ -158,7 +158,8 @@
     "img_144",
     "v_144",
     "img_145",
-    "v_145"
+    "v_145",
+    "img_146"
   ],
   "logs": [
     {
@@ -1730,6 +1731,16 @@
       "pinterest_url": "Live on Profile",
       "media": "video_square-metres-calculator.mp4",
       "timestamp": "2026-12-01T13:38:56.523985",
+      "status": "SUCCESS"
+    },
+    {
+      "id": "img_146",
+      "media_type": "image",
+      "title": "Contractor Secret: The Exact Math for Standard Red Bricks Per Sq Ft \ud83d\udee0\ufe0f",
+      "link": "https://tool-1-pied.vercel.app/calculators/concrete-masonry/brick-calculator",
+      "pinterest_url": "Live on Profile",
+      "media": "day12_brick_mortar_wall.jpg",
+      "timestamp": "2026-12-02T13:29:19.848736",
       "status": "SUCCESS"
     }
   ],
