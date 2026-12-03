@@ -1,5 +1,5 @@
 {
-  "total_backlinks": 154,
+  "total_backlinks": 155,
   "backlinks": [
     {
       "id": 1,
@@ -1540,6 +1540,16 @@
       "pinged_indexnow": true,
       "pinged_pingomatic": true,
       "timestamp": "2026-12-02T14:43:34.497984"
+    },
+    {
+      "id": 155,
+      "anchor_text": "Luxury Vinyl Plank (LVP) Carton Calculator",
+      "target_url": "https://tool-1-pied.vercel.app/calculators/flooring/vinyl-flooring-calculator",
+      "cluster": "flooring",
+      "domain_authority": "DA 92-96",
+      "pinged_indexnow": true,
+      "pinged_pingomatic": true,
+      "timestamp": "2026-12-03T19:10:16.513318"
     }
   ]
 }
