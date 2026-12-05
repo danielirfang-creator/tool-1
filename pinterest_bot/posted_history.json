@@ -163,7 +163,8 @@
     "v_146",
     "img_147",
     "v_147",
-    "img_148"
+    "img_148",
+    "v_148"
   ],
   "logs": [
     {
@@ -1785,6 +1786,16 @@
       "pinterest_url": "https://www.pinterest.com/pin/536891047215882350/?n=1&epik=dj0yJnU9Yk1xTnpKb1hYTnlaV1Z6Wm1GelpXTmpaV1kmcD0xJm49TnBYc2hWbWxqQm10MDdobEZvMXYxZyZ0PUFBQUFBR2o0R1lZ",
       "media": "day12_brick_mortar_wall.jpg",
       "timestamp": "2026-12-05T05:37:23.492715",
+      "status": "SUCCESS"
+    },
+    {
+      "id": "v_148",
+      "media_type": "video",
+      "title": "\ud83d\udee0\ufe0f STOP OVERPAYING FOR MATERIALS: Skirting Board Perimeter Math With 45\u00b0 Corner Miter Cuts",
+      "link": "https://tool-1-pied.vercel.app/calculators/rooms/skirting-board-calculator",
+      "pinterest_url": "https://www.pinterest.com/pin/536891047215882350/?n=1&epik=dj0yJnU9Yk1xTnpKb1hYTnlaV1Z6Wm1GelpXTmpaV1kmcD0xJm49TnBYc2hWbWxqQm10MDdobEZvMXYxZyZ0PUFBQUFBR2o0R1lZ",
+      "media": "video_skirting-board-calculator.mp4",
+      "timestamp": "2026-12-05T16:47:17.174023",
       "status": "SUCCESS"
     }
   ],
