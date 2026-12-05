@@ -1,5 +1,5 @@
 {
-  "total_backlinks": 156,
+  "total_backlinks": 157,
   "backlinks": [
     {
       "id": 1,
@@ -1560,6 +1560,16 @@
       "pinged_indexnow": true,
       "pinged_pingomatic": true,
       "timestamp": "2026-12-04T14:09:21.564081"
+    },
+    {
+      "id": 157,
+      "anchor_text": "Concrete Slab Yardage & Bag Estimator",
+      "target_url": "https://tool-1-pied.vercel.app/calculators/concrete-masonry/concrete-slab-calculator",
+      "cluster": "concrete-masonry",
+      "domain_authority": "DA 92-96",
+      "pinged_indexnow": true,
+      "pinged_pingomatic": true,
+      "timestamp": "2026-12-05T00:23:14.465077"
     }
   ]
 }
