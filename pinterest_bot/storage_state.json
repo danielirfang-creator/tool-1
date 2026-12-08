@@ -2,10 +2,10 @@
   "cookies": [
     {
       "name": "_GRECAPTCHA",
-      "value": "09AKhCRwiR3DD74yyPot9k_AFy6lrXFO1VtCpdQqFEix6BXgMJAVi3UCHWxc_GjxZsKmjE3TQuAQ-_QIkvEhYYm1k",
+      "value": "09AKhCRwi6klN28yh_mjd7mTwDX_K4jgWVz94Lwq2wYmCOUB2NBDWexsSTVENBuTsb9wcvx50O3I5yI_ibfC-2dMk",
       "domain": "www.recaptcha.net",
       "path": "/recaptcha",
-      "expires": 1812230226.404129,
+      "expires": 1812273611.268408,
       "httpOnly": true,
       "secure": true,
       "sameSite": "None"
@@ -155,28 +155,6 @@
       "_crHasCrossSiteAncestor": true
     },
     {
-      "name": "receive-cookie-deprecation",
-      "value": "1",
-      "domain": ".rubiconproject.com",
-      "path": "/",
-      "expires": 1796716049.890441,
-      "httpOnly": true,
-      "secure": true,
-      "sameSite": "None",
-      "partitionKey": "https://pinterest.com",
-      "_crHasCrossSiteAncestor": true
-    },
-    {
-      "name": "GLOBALID",
-      "value": "2uKlc8-sIBd58LFnXwFDGuH-f3MAJy2HDHM45QnMJrsKOkZucIu6rYe15mGtZY5WImr2o3VPwZQC4TM1",
-      "domain": ".bttrack.com",
-      "path": "/",
-      "expires": 1796716049.556545,
-      "httpOnly": false,
-      "secure": true,
-      "sameSite": "None"
-    },
-    {
       "name": "uid",
       "value": "8402219472555499668",
       "domain": ".turn.com",
@@ -280,10 +258,10 @@
     },
     {
       "name": "_routing_id",
-      "value": "\"65f4c37c-2be9-4d82-b5d7-625f90b75b3f\"",
+      "value": "\"1eba26a5-93e5-43ec-82dd-e467f49ce1c7\"",
       "domain": "www.pinterest.com",
       "path": "/",
-      "expires": 1796708366.171435,
+      "expires": 1796807995.918578,
       "httpOnly": true,
       "secure": false,
       "sameSite": "Lax"
@@ -293,7 +271,7 @@
       "value": "1",
       "domain": "www.pinterest.com",
       "path": "/",
-      "expires": 1796721412,
+      "expires": 1796764796,
       "httpOnly": false,
       "secure": true,
       "sameSite": "Lax"
@@ -303,27 +281,27 @@
       "value": "0",
       "domain": "api.pinterest.com",
       "path": "/",
-      "expires": 1796680025.221082,
+      "expires": 1796723410.292638,
       "httpOnly": true,
       "secure": true,
       "sameSite": "Lax"
     },
     {
       "name": "g_state",
-      "value": "{\"i_l\":0,\"i_ll\":1796678225282,\"i_b\":\"a9qkr9fTJvQF8B9b3kj4didk0hxbgCbz/y5vnGa/0MM\",\"i_e\":{\"enable_itp_optimization\":24},\"i_et\":1796678225282}",
+      "value": "{\"i_l\":0,\"i_ll\":1796721610313,\"i_b\":\"7Cdhtz1DIt/dA33Q0GFgu7YYDGJFyHpkY1LyYu36D5M\",\"i_e\":{\"enable_itp_optimization\":24},\"i_et\":1796721610313}",
       "domain": "www.pinterest.com",
       "path": "/",
-      "expires": 1812230225,
+      "expires": 1812273610,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
     },
     {
       "name": "tst",
-      "value": "Aaa2ha2HmllLBhgAMgvRegG2WPmrKNb4n-ZskyY9WuF-CCYHOzy_68TnHrrBUAyzWP-B2vF7pX5SiTZaRJF2DkfjuEUmRlU_MELZZgS_cg4_bRooA9TCuuzSaSdl_1PExqM8ESR4qKtlVTG2ddw8BvElcGU50-lG6_Iu_DFkeIm8OoQiFm3mcWBYK8AmwtvVThGOygoveFhRx4tzcg",
+      "value": "Aaa2mP0wD0jMPrEAOxFfhJmKJg5Plh4El4zstXffM7U4ooDMrgMG_Q1h1RC0dfXe405dohrsidwbFwlhUpTo04BfbOt1KHQxhQQU0SY5GXryG-kib_8I9OiQ8phNY2asnW1IEAeVMixfdJV86Za9at9dqvMy68bpzKJU5K9sA9RCCFtqeNB_ni8RtGNmiX9-z2gZ6QJpcjhvU4ijbA",
       "domain": ".pinterest.com",
       "path": "/",
-      "expires": 1796851025.868001,
+      "expires": 1796894410.820662,
       "httpOnly": true,
       "secure": true,
       "sameSite": "None"
@@ -351,7 +329,7 @@
         },
         {
           "name": "_epik_localstore",
-          "value": "\"{\\\"value\\\":\\\"dj0yJnU9RUUtOXNSSURYblNsRUdydW1hVjA0Z3YzMEdvMlNQX2omcD0yJm49WkNmNTY0TVNoMHJQQnFidzNqcjZyQSZ0PUFBQUFBR3NYSWtN\\\",\\\"expiry\\\":1828214225072}\""
+          "value": "\"{\\\"value\\\":\\\"dj0yJnU9UkdIckRITnFtcmI3MWt5bk5Lc3ZGS2I0VmtrUjJGRDYmcD0yJm49bk1Cb1d3WXVTUWdSUVVaWXNTYnUyZyZ0PUFBQUFBR3NYeTdz\\\",\\\"expiry\\\":1828257610131}\""
         },
         {
           "name": "pid",
@@ -371,7 +349,7 @@
         },
         {
           "name": "_grecaptcha",
-          "value": "09AKhCRwj_nJ8T_a5g-8W0mXub8LXw4CeaSqTgTMX-JXfljKXZN_Jyw3kHVoO0JjHBa5ilkqqVpamx_50zD8qKO5kiVLy95xJrWjBovV3Jz70Yj0JZ098f3D-UV5mRDHlp"
+          "value": "09AKhCRwgpi_oePnL6HofkKIQvLRBdFXAV1KtN0oN9GlBIv6ALCdGBWacDTGbbI5orkAYpPimHjFqewKGw-ayRtCwVnNKqemapd8FatVLBz8N8Y5nP4_URakrBdb5W-RDe"
         },
         {
           "name": "uoiou",
@@ -392,7 +370,7 @@
       "localStorage": [
         {
           "name": "_epik_localstore",
-          "value": "{\"value\":\"dj0yJnU9RUUtOXNSSURYblNsRUdydW1hVjA0Z3YzMEdvMlNQX2omcD0yJm49WkNmNTY0TVNoMHJQQnFidzNqcjZyQSZ0PUFBQUFBR3NYSWtN\",\"expiry\":1828214225741}"
+          "value": "{\"value\":\"dj0yJnU9UkdIckRITnFtcmI3MWt5bk5Lc3ZGS2I0VmtrUjJGRDYmcD0yJm49bk1Cb1d3WXVTUWdSUVVaWXNTYnUyZyZ0PUFBQUFBR3NYeTdz\",\"expiry\":1828257611023}"
         }
       ]
     },
@@ -405,7 +383,7 @@
         },
         {
           "name": "rc::f",
-          "value": "0aABaVUzVCf4cDUOgOs95xfNWblFsBnkWxBpt4KTVUHLbUHBygQiCs5aqHn3ismWNdyE7aHAc"
+          "value": "0aAEONSEsTLtWx1rtYhuYTZa9pWd1W6aij_ZeGuXvyyzVugmwHSHJXgaaFn-1-nzdZJCTAQU0"
         }
       ]
     }
