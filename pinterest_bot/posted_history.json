@@ -171,7 +171,8 @@
     "v_150",
     "img_151",
     "v_151",
-    "img_152"
+    "img_152",
+    "v_152"
   ],
   "logs": [
     {
@@ -1873,6 +1874,16 @@
       "pinterest_url": "https://www.pinterest.com/pin/536891047215882350/?n=1&epik=dj0yJnU9Yk1xTnpKb1hYTnlaV1Z6Wm1GelpXTmpaV1kmcD0xJm49TnBYc2hWbWxqQm10MDdobEZvMXYxZyZ0PUFBQUFBR2o0R1lZ",
       "media": "pin_gravel-calculator.jpg",
       "timestamp": "2026-12-08T22:57:19.808234",
+      "status": "SUCCESS"
+    },
+    {
+      "id": "v_152",
+      "media_type": "video",
+      "title": "\ud83c\udfe1 EXACT RENOVATION FORMULA: Stop Buying The Wrong Number of Tiles & Grout!",
+      "link": "https://tool-1-pied.vercel.app/calculators/flooring/tile-calculator",
+      "pinterest_url": "https://www.pinterest.com/pin/536891047215882350/?n=1&epik=dj0yJnU9Yk1xTnpKb1hYTnlaV1Z6Wm1GelpXTmpaV1kmcD0xJm49TnBYc2hWbWxqQm10MDdobEZvMXYxZyZ0PUFBQUFBR2o0R1lZ",
+      "media": "video_tile-calculator.mp4",
+      "timestamp": "2026-12-09T09:01:14.222167",
       "status": "SUCCESS"
     }
   ],
