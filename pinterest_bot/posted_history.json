@@ -172,7 +172,8 @@
     "img_151",
     "v_151",
     "img_152",
-    "v_152"
+    "v_152",
+    "img_153"
   ],
   "logs": [
     {
@@ -1884,6 +1885,16 @@
       "pinterest_url": "https://www.pinterest.com/pin/536891047215882350/?n=1&epik=dj0yJnU9Yk1xTnpKb1hYTnlaV1Z6Wm1GelpXTmpaV1kmcD0xJm49TnBYc2hWbWxqQm10MDdobEZvMXYxZyZ0PUFBQUFBR2o0R1lZ",
       "media": "video_tile-calculator.mp4",
       "timestamp": "2026-12-09T09:01:14.222167",
+      "status": "SUCCESS"
+    },
+    {
+      "id": "img_153",
+      "media_type": "image",
+      "title": "The 1-Minute Crushed Gravel & Stone Estimator Cheat Sheet Every DIYer Needs",
+      "link": "https://tool-1-pied.vercel.app/calculators/garden/gravel-calculator",
+      "pinterest_url": "https://www.pinterest.com/pin/536891047215882350/?n=1&epik=dj0yJnU9Yk1xTnpKb1hYTnlaV1Z6Wm1GelpXTmpaV1kmcD0xJm49TnBYc2hWbWxqQm10MDdobEZvMXYxZyZ0PUFBQUFBR2o0R1lZ",
+      "media": "day06_gravel_driveway.jpg",
+      "timestamp": "2026-12-10T02:07:41.191904",
       "status": "SUCCESS"
     }
   ],
