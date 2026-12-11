@@ -174,7 +174,8 @@
     "img_152",
     "v_152",
     "img_153",
-    "v_153"
+    "v_153",
+    "img_154"
   ],
   "logs": [
     {
@@ -1906,6 +1907,16 @@
       "pinterest_url": "https://www.pinterest.com/pin/536891047215882350/?n=1&epik=dj0yJnU9Yk1xTnpKb1hYTnlaV1Z6Wm1GelpXTmpaV1kmcD0xJm49TnBYc2hWbWxqQm10MDdobEZvMXYxZyZ0PUFBQUFBR2o0R1lZ",
       "media": "video_laminate-calculator.mp4",
       "timestamp": "2026-12-10T19:12:01.878623",
+      "status": "SUCCESS"
+    },
+    {
+      "id": "img_154",
+      "media_type": "image",
+      "title": "Avoid Costly Material Shortages: Crushed Gravel & Stone Estimator Matrix",
+      "link": "https://tool-1-pied.vercel.app/calculators/garden/gravel-calculator",
+      "pinterest_url": "https://www.pinterest.com/pin/536891047215882350/?n=1&epik=dj0yJnU9Yk1xTnpKb1hYTnlaV1Z6Wm1GelpXTmpaV1kmcD0xJm49TnBYc2hWbWxqQm10MDdobEZvMXYxZyZ0PUFBQUFBR2o0R1lZ",
+      "media": "pin_gravel-calculator.jpg",
+      "timestamp": "2026-12-11T09:59:21.797928",
       "status": "SUCCESS"
     }
   ],
