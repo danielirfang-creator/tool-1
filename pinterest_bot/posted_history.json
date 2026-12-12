@@ -176,7 +176,8 @@
     "img_153",
     "v_153",
     "img_154",
-    "v_154"
+    "v_154",
+    "img_155"
   ],
   "logs": [
     {
@@ -1928,6 +1929,16 @@
       "pinterest_url": "https://www.pinterest.com/pin/536891047215882350/?n=1&epik=dj0yJnU9Yk1xTnpKb1hYTnlaV1Z6Wm1GelpXTmpaV1kmcD0xJm49TnBYc2hWbWxqQm10MDdobEZvMXYxZyZ0PUFBQUFBR2o0R1lZ",
       "media": "video_vinyl-flooring-calculator.mp4",
       "timestamp": "2026-12-12T04:59:14.603388",
+      "status": "SUCCESS"
+    },
+    {
+      "id": "img_155",
+      "media_type": "image",
+      "title": "How to Calculate Landscape Rock Volume Without Waste or Guesswork",
+      "link": "https://tool-1-pied.vercel.app/calculators/garden/gravel-calculator",
+      "pinterest_url": "https://www.pinterest.com/pin/536891047215882350/?n=1&epik=dj0yJnU9Yk1xTnpKb1hYTnlaV1Z6Wm1GelpXTmpaV1kmcD0xJm49TnBYc2hWbWxqQm10MDdobEZvMXYxZyZ0PUFBQUFBR2o0R1lZ",
+      "media": "day06_gravel_driveway.jpg",
+      "timestamp": "2026-12-12T23:38:14.610251",
       "status": "SUCCESS"
     }
   ],
