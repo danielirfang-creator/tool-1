@@ -175,7 +175,8 @@
     "v_152",
     "img_153",
     "v_153",
-    "img_154"
+    "img_154",
+    "v_154"
   ],
   "logs": [
     {
@@ -1917,6 +1918,16 @@
       "pinterest_url": "https://www.pinterest.com/pin/536891047215882350/?n=1&epik=dj0yJnU9Yk1xTnpKb1hYTnlaV1Z6Wm1GelpXTmpaV1kmcD0xJm49TnBYc2hWbWxqQm10MDdobEZvMXYxZyZ0PUFBQUFBR2o0R1lZ",
       "media": "pin_gravel-calculator.jpg",
       "timestamp": "2026-12-11T09:59:21.797928",
+      "status": "SUCCESS"
+    },
+    {
+      "id": "v_154",
+      "media_type": "video",
+      "title": "\ud83c\udfe1 EXACT RENOVATION FORMULA: Exact LVP Cartons Needed With Click-Lock Overlap",
+      "link": "https://tool-1-pied.vercel.app/calculators/flooring/vinyl-flooring-calculator",
+      "pinterest_url": "https://www.pinterest.com/pin/536891047215882350/?n=1&epik=dj0yJnU9Yk1xTnpKb1hYTnlaV1Z6Wm1GelpXTmpaV1kmcD0xJm49TnBYc2hWbWxqQm10MDdobEZvMXYxZyZ0PUFBQUFBR2o0R1lZ",
+      "media": "video_vinyl-flooring-calculator.mp4",
+      "timestamp": "2026-12-12T04:59:14.603388",
       "status": "SUCCESS"
     }
   ],
