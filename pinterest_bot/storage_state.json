@@ -2,10 +2,10 @@
   "cookies": [
     {
       "name": "_GRECAPTCHA",
-      "value": "09AKhCRwjIhjeeF4fWFfpjmaWYzLKS_EYYjHeYLB8Su8Rogfdwyy8lJLXcXIqAn0EQVAM4sYETltYWJc3Ijf42uj8",
+      "value": "09AKhCRwj9HvO3y0itsyRdpVEQIOeW4G8xupsXdk_IIPmc29uht3eaMgBZYdfRCeKOm6qbGuXdDJVG2yBut4sxmUI",
       "domain": "www.recaptcha.net",
       "path": "/recaptcha",
-      "expires": 1812769346.224677,
+      "expires": 1812831475.53527,
       "httpOnly": true,
       "secure": true,
       "sameSite": "None"
@@ -267,31 +267,41 @@
       "sameSite": "Lax"
     },
     {
+      "name": "sessionFunnelEventLogged",
+      "value": "1",
+      "domain": "www.pinterest.com",
+      "path": "/",
+      "expires": 1797322661,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
       "name": "_ir",
       "value": "0",
       "domain": "api.pinterest.com",
       "path": "/",
-      "expires": 1797219145.12875,
+      "expires": 1797281274.632772,
       "httpOnly": true,
       "secure": true,
       "sameSite": "Lax"
     },
     {
       "name": "g_state",
-      "value": "{\"i_l\":0,\"i_ll\":1797217345228,\"i_b\":\"IN+5+NAMAuyWq4lDY4DZoKFi5R8nU4hGtIrJqI+vL0w\",\"i_e\":{\"enable_itp_optimization\":24},\"i_et\":1797217345228}",
+      "value": "{\"i_l\":0,\"i_ll\":1797279474709,\"i_b\":\"JzDkW6biADrxEIM4HuujSQFyM5IXnWIih2UDVT2ywnE\",\"i_e\":{\"enable_itp_optimization\":24},\"i_et\":1797279474709}",
       "domain": "www.pinterest.com",
       "path": "/",
-      "expires": 1812769345,
+      "expires": 1812831474,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
     },
     {
       "name": "tst",
-      "value": "AabcRpg7O8YswGQALsYCmG2ZJQvvbpvHFGKwYMFhxGImLKCndLqLa7QiC29easkaDR9QPC7GRks5W0wto8uItA-NLGm3KKPmOi8U1vkAF_P1xPopEBq2JPaaJo8zTo9AIcv3gjutfegdW4Zq6Ijcg6FHnye7xVYso5CpmGSLYAmiVsnJDNLTU98yiL3mEIVozGloD2vhIR780UyxKw",
+      "value": "AabcGOFBXD0o4qQAAXUbxna0tBcLDmK2n0eNTMVsuV8pKmk8rIo9iOvMKds1c7ty63_YnoQXzxcSaMRmdP6LUj1eQ1li4DqgXJnYFvPTFRW4wQ3rNjCFYnmNd34R5C8nkO7hu18buqNLfUaefC_9i6IwPNYLF8YzDxCZfUjMNd8JM5br6f_tJBkrUKqNJomoGLBmdEsKeiXKYNkOoQ",
       "domain": ".pinterest.com",
       "path": "/",
-      "expires": 1797390145.568345,
+      "expires": 1797452275.368636,
       "httpOnly": true,
       "secure": true,
       "sameSite": "None"
@@ -318,16 +328,28 @@
           "value": "0"
         },
         {
+          "name": "_epik_localstore",
+          "value": "\"{\\\"value\\\":\\\"dj0yJnU9N0VxTW5sUG84ZGFfbzNwa1VRei1jQzRNRmlwUXM4RUwmcD0yJm49Ml90VUlIcDFFQjg2V2JsX3lxWkJGdyZ0PUFBQUFBR3NnVHVR\\\",\\\"expiry\\\":1828815474532}\""
+        },
+        {
           "name": "pid",
           "value": "{\"ps_encoded_bid\":\"AZjuJ5ig3+xNBp6NRdC3z60YbyAbrvFf5vtHdgWkViX9iA1GRodTvsowmH99PySMgmg=\",\"ps_expiry_time\":1851910183000,\"ps_last_update_time\":\"\"}"
+        },
+        {
+          "name": "_video_autoplay_state",
+          "value": "1"
         },
         {
           "name": "x-ark-arid-https://okra.pinterest.com",
           "value": "0qV7pzfMelQfMkbXB4rVeP2JqsLlQCE+zaGV4ZodSzY0fcbtLriX+IVhdcM9+5mM5kIRrl/6GYN3iExSw8Vw/1UCxuVnaV2JElo8UFR2Tggt1jcu9Ulthti/irJqAsT3Q747C56lwMENwRbAM41gv90ZZC/2Sgw=**MsxT1AAVyaulj88v"
         },
         {
+          "name": "adblock",
+          "value": "{\"isDetected\":false}"
+        },
+        {
           "name": "_grecaptcha",
-          "value": "09AKhCRwhQbRHqLzEAJI1Vu5qnWA5gOcjs8R8FNqDK-dy9pzo-MK1SbhyP8GjxTBbsa1ArihRAt0GCBNbkd3YI0PlAmkx4aaaon9HSxee8BPAFVBG9fB37nE4dkYSOSwsu"
+          "value": "09AKhCRwhrVbgjlgF-0t1cmxlyR8DWMWDESJ-WixdmLrhWLz_If6cBr3P_tnoeVifdsLU_uuhHzq53Ob3IAXZh5rrL6ipaNweNLFTLjE8NrTHbeLxtG-SxrPSk1Ojfajht"
         },
         {
           "name": "uoiou",
@@ -348,7 +370,7 @@
       "localStorage": [
         {
           "name": "_epik_localstore",
-          "value": "{\"value\":null,\"expiry\":null}"
+          "value": "{\"value\":\"dj0yJnU9N0VxTW5sUG84ZGFfbzNwa1VRei1jQzRNRmlwUXM4RUwmcD0yJm49Ml90VUlIcDFFQjg2V2JsX3lxWkJGdyZ0PUFBQUFBR3NnVHVR\",\"expiry\":1828815475211}"
         }
       ]
     },
@@ -361,7 +383,7 @@
         },
         {
           "name": "rc::f",
-          "value": "0aAEONSEuvL1YtuHsCSLQw9IqSLFyuo71vzZpg9kiHgjaOuzH15mPzOHJ29FDms4EdmmFeBmw"
+          "value": "0aAEONSEvTejYf_EnUXt-CkOmuDmKHntHCkbWUMtwQXopTYeIqNtZADLuke7vMRn68lWYZviQ"
         }
       ]
     }
