@@ -1,5 +1,5 @@
 {
-  "total_backlinks": 175,
+  "total_backlinks": 176,
   "backlinks": [
     {
       "id": 1,
@@ -1750,6 +1750,16 @@
       "pinged_indexnow": true,
       "pinged_pingomatic": true,
       "timestamp": "2026-12-17T12:06:36.750653"
+    },
+    {
+      "id": 176,
+      "anchor_text": "Precision Flooring Material Calculator",
+      "target_url": "https://tool-1-pied.vercel.app/calculators/flooring/flooring-calculator",
+      "cluster": "flooring",
+      "domain_authority": "DA 92-96",
+      "pinged_indexnow": true,
+      "pinged_pingomatic": true,
+      "timestamp": "2026-12-17T21:38:36.069593"
     }
   ]
 }
