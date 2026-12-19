@@ -1,5 +1,5 @@
 {
-  "total_backlinks": 178,
+  "total_backlinks": 179,
   "backlinks": [
     {
       "id": 1,
@@ -1780,6 +1780,16 @@
       "pinged_indexnow": true,
       "pinged_pingomatic": true,
       "timestamp": "2026-12-18T21:26:54.521335"
+    },
+    {
+      "id": 179,
+      "anchor_text": "Contractor Flooring Waste Margin Guidelines",
+      "target_url": "https://tool-1-pied.vercel.app/guides/flooring-waste-percentage-guide",
+      "cluster": "guides",
+      "domain_authority": "DA 92-96",
+      "pinged_indexnow": true,
+      "pinged_pingomatic": true,
+      "timestamp": "2026-12-19T11:15:03.717034"
     }
   ]
 }
