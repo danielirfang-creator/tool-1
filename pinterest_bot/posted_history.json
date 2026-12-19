@@ -193,7 +193,8 @@
     "v_161",
     "img_162",
     "v_162",
-    "img_163"
+    "img_163",
+    "v_163"
   ],
   "logs": [
     {
@@ -2115,6 +2116,16 @@
       "pinterest_url": "https://www.pinterest.com/pin/536891047215882350/?n=1&epik=dj0yJnU9Yk1xTnpKb1hYTnlaV1Z6Wm1GelpXTmpaV1kmcD0xJm49TnBYc2hWbWxqQm10MDdobEZvMXYxZyZ0PUFBQUFBR2o0R1lZ",
       "media": "day23_topsoil_raised_bed.jpg",
       "timestamp": "2026-12-19T16:24:06.370239",
+      "status": "SUCCESS"
+    },
+    {
+      "id": "v_163",
+      "media_type": "video",
+      "title": "\ud83c\udfe1 EXACT RENOVATION FORMULA: Concrete Slab Yardage Matrix: Volume & Bags Estimator",
+      "link": "https://tool-1-pied.vercel.app/calculators/concrete-masonry/concrete-slab-calculator",
+      "pinterest_url": "https://www.pinterest.com/pin/536891047215882350/?n=1&epik=dj0yJnU9Yk1xTnpKb1hYTnlaV1Z6Wm1GelpXTmpaV1kmcD0xJm49TnBYc2hWbWxqQm10MDdobEZvMXYxZyZ0PUFBQUFBR2o0R1lZ",
+      "media": "video_concrete-slab-calculator.mp4",
+      "timestamp": "2026-12-19T22:43:14.991652",
       "status": "SUCCESS"
     }
   ],
