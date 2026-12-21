@@ -1,5 +1,5 @@
 {
-  "total_backlinks": 183,
+  "total_backlinks": 184,
   "backlinks": [
     {
       "id": 1,
@@ -1830,6 +1830,16 @@
       "pinged_indexnow": true,
       "pinged_pingomatic": true,
       "timestamp": "2026-12-21T13:51:37.388916"
+    },
+    {
+      "id": 184,
+      "anchor_text": "Concrete Footing & Pier Volume Guide",
+      "target_url": "https://tool-1-pied.vercel.app/calculators/concrete-masonry/concrete-footing-calculator",
+      "cluster": "concrete-masonry",
+      "domain_authority": "DA 92-96",
+      "pinged_indexnow": true,
+      "pinged_pingomatic": true,
+      "timestamp": "2026-12-21T23:55:21.515964"
     }
   ]
 }
