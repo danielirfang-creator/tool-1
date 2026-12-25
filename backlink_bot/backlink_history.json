@@ -1,5 +1,5 @@
 {
-  "total_backlinks": 191,
+  "total_backlinks": 192,
   "backlinks": [
     {
       "id": 1,
@@ -1910,6 +1910,16 @@
       "pinged_indexnow": true,
       "pinged_pingomatic": true,
       "timestamp": "2026-12-25T12:51:44.148700"
+    },
+    {
+      "id": 192,
+      "anchor_text": "DIY Tile & Grout Coverage Estimator",
+      "target_url": "https://tool-1-pied.vercel.app/calculators/flooring/tile-calculator",
+      "cluster": "flooring",
+      "domain_authority": "DA 92-96",
+      "pinged_indexnow": true,
+      "pinged_pingomatic": true,
+      "timestamp": "2026-12-25T22:19:08.948552"
     }
   ]
 }
