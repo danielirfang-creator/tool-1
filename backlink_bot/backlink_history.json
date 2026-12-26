@@ -1,5 +1,5 @@
 {
-  "total_backlinks": 192,
+  "total_backlinks": 193,
   "backlinks": [
     {
       "id": 1,
@@ -1920,6 +1920,16 @@
       "pinged_indexnow": true,
       "pinged_pingomatic": true,
       "timestamp": "2026-12-25T22:19:08.948552"
+    },
+    {
+      "id": 193,
+      "anchor_text": "Laminate Plank & Underlayment Calculator",
+      "target_url": "https://tool-1-pied.vercel.app/calculators/flooring/laminate-calculator",
+      "cluster": "flooring",
+      "domain_authority": "DA 92-96",
+      "pinged_indexnow": true,
+      "pinged_pingomatic": true,
+      "timestamp": "2026-12-26T12:09:15.555402"
     }
   ]
 }
