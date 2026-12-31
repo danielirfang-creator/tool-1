@@ -229,7 +229,8 @@
     "v_179",
     "img_180",
     "v_180",
-    "img_181"
+    "img_181",
+    "img_182"
   ],
   "logs": [
     {
@@ -2511,6 +2512,16 @@
       "pinterest_url": "https://www.pinterest.com/pin/536891047215882350/?n=1&epik=dj0yJnU9Yk1xTnpKb1hYTnlaV1Z6Wm1GelpXTmpaV1kmcD0xJm49TnBYc2hWbWxqQm10MDdobEZvMXYxZyZ0PUFBQUFBR2o0R1lZ",
       "media": "pin_gravel-calculator.jpg",
       "timestamp": "2026-12-30T18:56:51.437399",
+      "status": "SUCCESS"
+    },
+    {
+      "id": "img_182",
+      "media_type": "image",
+      "title": "How Much Crushed Stone Tons Do You REALLY Need? [Free Estimator]",
+      "link": "https://tool-1-pied.vercel.app/calculators/garden/gravel-calculator",
+      "pinterest_url": "https://www.pinterest.com/pin/536891047215882350/?n=1&epik=dj0yJnU9Yk1xTnpKb1hYTnlaV1Z6Wm1GelpXTmpaV1kmcD0xJm49TnBYc2hWbWxqQm10MDdobEZvMXYxZyZ0PUFBQUFBR2o0R1lZ",
+      "media": "day06_gravel_driveway.jpg",
+      "timestamp": "2026-12-31T00:49:09.863000",
       "status": "SUCCESS"
     }
   ],
